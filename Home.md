@@ -8,16 +8,16 @@
 
 > 本页由 CI 自动同步（`docs/wiki/Home.md` 是单一数据源），版本号与下载链接在每次发版时刷新。
 
-**最新版本：v0.1.10**
+**最新版本：v0.1.11**
 
 ## 下载
 
 | 平台 | 官方源 | ghfast 加速 | ghproxy 加速 |
 | :--- | :--- | :--- | :--- |
-| Windows (amd64) | [下载](https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-windows-amd64.exe) | [高速](https://ghfast.top/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-windows-amd64.exe) | [高速](https://ghproxy.net/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-windows-amd64.exe) |
-| Linux (amd64) | [下载](https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-linux-amd64) | [高速](https://ghfast.top/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-linux-amd64) | [高速](https://ghproxy.net/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-linux-amd64) |
-| macOS (amd64) | [下载](https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-darwin-amd64) | [高速](https://ghfast.top/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-darwin-amd64) | [高速](https://ghproxy.net/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-darwin-amd64) |
-| macOS (arm64) | [下载](https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-darwin-arm64) | [高速](https://ghfast.top/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-darwin-arm64) | [高速](https://ghproxy.net/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.10/pcmannager-darwin-arm64) |
+| Windows (amd64) | [下载](https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-windows-amd64.exe) | [高速](https://ghfast.top/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-windows-amd64.exe) | [高速](https://ghproxy.net/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-windows-amd64.exe) |
+| Linux (amd64) | [下载](https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-linux-amd64) | [高速](https://ghfast.top/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-linux-amd64) | [高速](https://ghproxy.net/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-linux-amd64) |
+| macOS (amd64) | [下载](https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-darwin-amd64) | [高速](https://ghfast.top/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-darwin-amd64) | [高速](https://ghproxy.net/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-darwin-amd64) |
+| macOS (arm64) | [下载](https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-darwin-arm64) | [高速](https://ghfast.top/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-darwin-arm64) | [高速](https://ghproxy.net/https://github.com/Snow0xcc/PCMannager/releases/download/v0.1.11/pcmannager-darwin-arm64) |
 
 镜像站偶发限流，某个节点不可用时请切换其它节点或官方源。
 
